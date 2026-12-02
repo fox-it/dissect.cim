@@ -371,7 +371,7 @@ class Qualifier:
 class Dynprops:
     def __init__(self, fh: BinaryIO):
         self.fh = fh
-        self.dynprops_state = DYNPROPS_STATES._read(fh)
+        self.dynprops_state = DYNPROPS_STATES(fh)
         self.dynprops = None
 
         if self.has_dynprops:
